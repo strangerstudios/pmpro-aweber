@@ -16,6 +16,7 @@ class AWeberResponse extends AWeberAPIBase {
     public $adapter = false;
     public $data = array();
     public $_dynamicData = array();
+    public $url;
 
     /**
      * __construct
