@@ -77,6 +77,7 @@ class OAuthApplication implements AWeberOAuthAdapter {
     // as a proxy for
     public $consumerKey = false;
     public $consumerSecret = false;
+    public $app;
 
     /**
      * __construct
