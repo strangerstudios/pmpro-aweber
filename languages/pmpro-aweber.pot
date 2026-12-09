@@ -2,40 +2,40 @@
 # This file is distributed under the same license as the Paid Memberships Pro - AWeber Add On plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Paid Memberships Pro - AWeber Add On 1.4.3\n"
-"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
-"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-18T17:57:21+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-09T16:08:36+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - AWeber Add On 1.4.4\n"
+"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-aweber\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: pmpro-aweber.php
+#: pmpro-aweber.php:5
 msgid "Paid Memberships Pro - AWeber Add On"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: pmpro-aweber.php
+#: pmpro-aweber.php:7
 msgid "https://www.paidmembershipspro.com/add-ons/pmpro-aweber-integration/"
 msgstr ""
 
 #. Description of the plugin
-#: pmpro-aweber.php
+#: pmpro-aweber.php:9
 msgid "Add users and members to AWeber lists based on their membership level."
 msgstr ""
 
 #. Author of the plugin
-#: pmpro-aweber.php
+#: pmpro-aweber.php:13
 msgid "Paid Memberships Pro"
 msgstr ""
 
 #. Author URI of the plugin
-#: pmpro-aweber.php
+#: pmpro-aweber.php:15
 msgid "https://www.paidmembershipspro.com/"
 msgstr ""
 
@@ -47,181 +47,181 @@ msgstr ""
 msgid "Please check your PMPro AWeber settings and reauthorize if necessary."
 msgstr ""
 
-#: pmpro-aweber.php:341
+#: pmpro-aweber.php:356
 msgid "General Settings"
 msgstr ""
 
-#: pmpro-aweber.php:342
+#: pmpro-aweber.php:357
 msgid "AWeber Authorization Code"
 msgstr ""
 
-#: pmpro-aweber.php:343
+#: pmpro-aweber.php:358
 msgid "AWeber Consumer Key"
 msgstr ""
 
-#: pmpro-aweber.php:344
+#: pmpro-aweber.php:359
 msgid "AWeber Consumer Secret"
 msgstr ""
 
-#: pmpro-aweber.php:345
+#: pmpro-aweber.php:360
 msgid "AWeber Access Key"
 msgstr ""
 
-#: pmpro-aweber.php:346
+#: pmpro-aweber.php:361
 msgid "AWeber Access Secret"
 msgstr ""
 
-#: pmpro-aweber.php:347
+#: pmpro-aweber.php:362
 msgid "Non-Members Lists"
 msgstr ""
 
-#: pmpro-aweber.php:349
+#: pmpro-aweber.php:364
 msgid "Unsubscribe on Level Change?"
 msgstr ""
 
-#: pmpro-aweber.php:352
+#: pmpro-aweber.php:367
 msgid "Membership Levels and Lists"
 msgstr ""
 
-#: pmpro-aweber.php:401
+#: pmpro-aweber.php:416
 msgid "PMPro is installed."
 msgstr ""
 
 #. translators: %s: link to the Membership Levels page
-#: pmpro-aweber.php:410
+#: pmpro-aweber.php:425
 #, php-format
 msgid "Once you've %s, you will be able to assign AWeber lists to them here."
 msgstr ""
 
-#: pmpro-aweber.php:411
+#: pmpro-aweber.php:426
 msgid "created some levels in Paid Memberships Pro"
 msgstr ""
 
-#: pmpro-aweber.php:419
+#: pmpro-aweber.php:434
 msgid "For each level below, choose the lists which should be subscribed to when a new user registers."
 msgstr ""
 
 #. translators: %s: link to activate Paid Memberships Pro
 #. translators: %s: link to install Paid Memberships Pro
-#: pmpro-aweber.php:433
-#: pmpro-aweber.php:446
+#: pmpro-aweber.php:448
+#: pmpro-aweber.php:461
 #, php-format
 msgid "%s to add membership functionality to your site and finer control over your AWeber lists."
 msgstr ""
 
-#: pmpro-aweber.php:434
+#: pmpro-aweber.php:449
 msgid "Activate Paid Memberships Pro"
 msgstr ""
 
-#: pmpro-aweber.php:447
+#: pmpro-aweber.php:462
 msgid "Install Paid Memberships Pro"
 msgstr ""
 
-#: pmpro-aweber.php:470
+#: pmpro-aweber.php:485
 msgid "To get started, you must authorize this website to access your AWeber account."
 msgstr ""
 
-#: pmpro-aweber.php:470
-#: pmpro-aweber.php:472
+#: pmpro-aweber.php:485
+#: pmpro-aweber.php:487
 msgid "Click here to authorize this site to access your AWeber account."
 msgstr ""
 
-#: pmpro-aweber.php:470
+#: pmpro-aweber.php:485
 msgid "Then copy the 'authorization code' given into the field above and click 'Save Settings' to continue."
 msgstr ""
 
-#: pmpro-aweber.php:472
+#: pmpro-aweber.php:487
 msgid "You must reauthorize the PMPro AWeber App at AWeber."
 msgstr ""
 
-#: pmpro-aweber.php:472
+#: pmpro-aweber.php:487
 msgid "Then copy the new 'authorization code' given and replace it into the field above and click 'Save Settings' to continue."
 msgstr ""
 
-#: pmpro-aweber.php:478
-#: pmpro-aweber.php:830
+#: pmpro-aweber.php:493
+#: pmpro-aweber.php:850
 msgid "Save Settings"
 msgstr ""
 
-#: pmpro-aweber.php:493
-#: pmpro-aweber.php:511
-#: pmpro-aweber.php:529
-#: pmpro-aweber.php:547
+#: pmpro-aweber.php:508
+#: pmpro-aweber.php:526
+#: pmpro-aweber.php:544
+#: pmpro-aweber.php:562
 msgid "This value is automatically generated when the Authorization Code above is set."
 msgstr ""
 
-#: pmpro-aweber.php:579
-#: pmpro-aweber.php:620
+#: pmpro-aweber.php:594
+#: pmpro-aweber.php:635
 msgid "No lists found."
 msgstr ""
 
-#: pmpro-aweber.php:588
-#: pmpro-aweber.php:871
+#: pmpro-aweber.php:603
+#: pmpro-aweber.php:891
 msgid "No"
 msgstr ""
 
-#: pmpro-aweber.php:589
+#: pmpro-aweber.php:604
 msgid "Yes"
 msgstr ""
 
-#: pmpro-aweber.php:690
+#: pmpro-aweber.php:710
 msgid "PMPro AWeber Options"
 msgstr ""
 
-#: pmpro-aweber.php:690
+#: pmpro-aweber.php:710
 msgid "PMPro AWeber"
 msgstr ""
 
-#: pmpro-aweber.php:803
+#: pmpro-aweber.php:823
 msgid "PMPro AWeber Integration Options"
 msgstr ""
 
-#: pmpro-aweber.php:811
+#: pmpro-aweber.php:831
 msgid "This plugin will integrate your site with AWeber. You can choose one or more AWeber lists to have users subscribed to when they signup for your site."
 msgstr ""
 
 #. translators: %s: link to Paid Memberships Pro
-#: pmpro-aweber.php:815
+#: pmpro-aweber.php:835
 #, php-format
 msgid "If you have %s installed, you can also choose one or more AWeber lists to have members subscribed to for each membership level."
 msgstr ""
 
-#: pmpro-aweber.php:819
+#: pmpro-aweber.php:839
 msgid "Don't have an AWeber account?"
 msgstr ""
 
-#: pmpro-aweber.php:819
+#: pmpro-aweber.php:839
 msgid "Get one here."
 msgstr ""
 
-#: pmpro-aweber.php:844
+#: pmpro-aweber.php:864
 msgid "Settings"
 msgstr ""
 
-#: pmpro-aweber.php:857
+#: pmpro-aweber.php:877
 msgid "View Documentation"
 msgstr ""
 
-#: pmpro-aweber.php:857
+#: pmpro-aweber.php:877
 msgid "Docs"
 msgstr ""
 
-#: pmpro-aweber.php:858
+#: pmpro-aweber.php:878
 msgid "Visit Customer Support Forum"
 msgstr ""
 
-#: pmpro-aweber.php:858
+#: pmpro-aweber.php:878
 msgid "Support"
 msgstr ""
 
-#: pmpro-aweber.php:872
+#: pmpro-aweber.php:892
 msgid "Yes (Only old level lists.)"
 msgstr ""
 
-#: pmpro-aweber.php:873
+#: pmpro-aweber.php:893
 msgid "Yes (All other lists.)"
 msgstr ""
 
-#: pmpro-aweber.php:875
+#: pmpro-aweber.php:895
 msgid "Recommended: Yes. However, if you manage multiple lists in AWeber and have users subscribe outside of WordPress, you may want to choose No so contacts aren't unsubscribed from other lists when they register on your site."
 msgstr ""
