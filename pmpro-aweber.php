@@ -299,29 +299,44 @@ function pmproaw_profile_update($user_id, $old_user_data)
 	{			
 		try {
 			//get all lists
-			$pmproaw_lists = $account->lists->data['entries'];
-		
+			if($account->lists->data['total_size'] > 99) {
+				//need to grab lists this way to get > 100
+				$pmproaw_lists = array();
+				foreach($account->lists as $somelist) {
+					$pmproaw_lists[] = $somelist->data;
+				}
+			} else {
+				//just get the entries array which has first 100
+				$pmproaw_lists = $account->lists->data['entries'];
+			}
+
 			if(!empty($pmproaw_lists))
 			{
 				foreach($pmproaw_lists as $list)
 				{
-					//get list
-					$listURL = "/accounts/{$account->id}/lists/{$list['id']}";
-					$aw_list = $account->loadFromUrl($listURL);
+					// Catch errors per list so one failing list doesn't stop the rest from updating.
+					try {
+						//get list
+						$listURL = "/accounts/{$account->id}/lists/{$list['id']}";
+						$aw_list = $account->loadFromUrl($listURL);
 
-					//find subscriber
-					$subscribers = $aw_list->subscribers;
-				
-					$params = array(
-						'status' => 'subscribed',
-						'email'  => $old_user_data->user_email,
-					);
-					$found_subscribers = $subscribers->find($params);
-					if ( count( $found_subscribers ) ) {
-						// Subscriber found. Change email.
-						$subscriber = $found_subscribers[0];
-						$subscriber->email = $new_user_data->user_email;
-						$subscriber->save();
+						//find subscriber
+						$subscribers = $aw_list->subscribers;
+					
+						$params = array(
+							'status' => 'subscribed',
+							'email'  => $old_user_data->user_email,
+						);
+						$found_subscribers = $subscribers->find($params);
+						if ( count( $found_subscribers ) ) {
+							// Subscriber found. Change email.
+							$subscriber = $found_subscribers[0];
+							$subscriber->email = $new_user_data->user_email;
+							$subscriber->save();
+						}
+					}
+					catch(AWeberAPIException $exc) {
+						//just catching errors to hide them from users
 					}
 				}
 			}
