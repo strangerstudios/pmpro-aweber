@@ -314,23 +314,29 @@ function pmproaw_profile_update($user_id, $old_user_data)
 			{
 				foreach($pmproaw_lists as $list)
 				{
-					//get list
-					$listURL = "/accounts/{$account->id}/lists/{$list['id']}";
-					$aw_list = $account->loadFromUrl($listURL);
+					// Catch errors per list so one failing list doesn't stop the rest from updating.
+					try {
+						//get list
+						$listURL = "/accounts/{$account->id}/lists/{$list['id']}";
+						$aw_list = $account->loadFromUrl($listURL);
 
-					//find subscriber
-					$subscribers = $aw_list->subscribers;
-				
-					$params = array(
-						'status' => 'subscribed',
-						'email'  => $old_user_data->user_email,
-					);
-					$found_subscribers = $subscribers->find($params);
-					if ( count( $found_subscribers ) ) {
-						// Subscriber found. Change email.
-						$subscriber = $found_subscribers[0];
-						$subscriber->email = $new_user_data->user_email;
-						$subscriber->save();
+						//find subscriber
+						$subscribers = $aw_list->subscribers;
+					
+						$params = array(
+							'status' => 'subscribed',
+							'email'  => $old_user_data->user_email,
+						);
+						$found_subscribers = $subscribers->find($params);
+						if ( count( $found_subscribers ) ) {
+							// Subscriber found. Change email.
+							$subscriber = $found_subscribers[0];
+							$subscriber->email = $new_user_data->user_email;
+							$subscriber->save();
+						}
+					}
+					catch(AWeberAPIException $exc) {
+						//just catching errors to hide them from users
 					}
 				}
 			}
