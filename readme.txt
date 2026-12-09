@@ -2,8 +2,8 @@
 Contributors: strangerstudios, paidmembershipspro
 Tags: pmpro, paid memberships pro, aweber, email marketing
 Requires at least: 5.2
-Tested up to: 7.1
-Stable tag: 1.4.3
+Tested up to: 7.2
+Stable tag: 1.4.4
 
 Add users and members to AWeber lists based on their membership level.
 
@@ -51,6 +51,11 @@ Please visit our premium support site at http://www.paidmembershipspro.com for m
 2. Membership-level specific list subscription settings.
 
 == Changelog ==
+= 1.4.4 - 2026-12-09 =
+* BUG FIX/ENHANCEMENT: Fixed PHP 8.1+ and 8.2+ deprecation notices from the bundled AWeber API library. #49 (@dparker1005)
+* BUG FIX: Fixed email changes not syncing to AWeber lists beyond the first 100 in an account, and a single failing list no longer stops the update for the rest. #50 (@dparker1005)
+* BUG FIX: Fixed PHP warnings when saving a new AWeber authorization code. #51 (@dparker1005)
+
 = 1.4.3 - 2026-11-18 =
 * ENHANCEMENT: Admin strings are now translatable using the pmpro-aweber text domain. #45 (@dparker1005)
 * BUG FIX: Fixed an issue where new users were only subscribed to the first selected non-member list. #46, #48 (@dparker1005)
